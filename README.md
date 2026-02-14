@@ -1,66 +1,67 @@
-# 👋 Hi, I'm Neha Patil
+Neha Patil
 
-🎯 **Angular Developer | 1.3+ Years of Experience**
+Angular Developer | 3 Years Experience
+Pune, India
+📧 sp028905@gmail.com
 
-📍 Based in Surat, Gujarat, India  
-📫 Email: sp028905@gmail.com  
-🔗 [LinkedIn](https://linkedin.com/in/nehapatil49)
+🔗 LinkedIn: https://linkedin.com/in/nehapatil49
 
+Professional Summary
 
----
+Angular Developer with 3+ years of experience building scalable, secure, and high-performance web applications. Strong expertise in Angular, TypeScript, REST API integration, and modular UI architecture. Experienced in developing enterprise workflow systems, implementing role-based access control, and delivering production-ready applications in Agile environments.
 
-## 👩‍💻 About Me
+Technical Skills
 
-I’m a passionate **Front-End Angular Developer** with hands-on experience in building scalable and responsive web applications. I specialize in **Angular**, **TypeScript**, **JavaScript**, and **Bootstrap**, and love creating clean and optimized user interfaces.
+Frontend: Angular (8–14), TypeScript, JavaScript (ES6+)
+UI Technologies: HTML5, CSS3, SCSS, Bootstrap
+Concepts: Reactive Forms, Lazy Loading, RBAC, REST API Integration, Authentication & Authorization
+Tools: Git, GitHub, JIRA, VS Code
+Methodology: Agile / Scrum
 
-🔭 Currently working on a **Hospital Management System** using Angular 14 and Node.js  
-🌱 Learning advanced Angular, RxJS, and UI/UX optimization techniques  
-💬 Ask me about **Angular, JavaScript, HTML/CSS, and front-end best practices**
+Current Focus
 
----
+Working on a Hospital Management System using Angular 14 and Node.js
 
-## 🔧 Tech Stack
+Enhancing application performance with Lazy Loading and optimized API handling
 
-**Languages & Frameworks:**  
-`Angular` `TypeScript` `JavaScript` `HTML5` `CSS3` `Bootstrap`
+Learning advanced Angular patterns, RxJS, and UI optimization strategies
 
-**Tools & Platforms:**  
-`Git` `GitHub` `Visual Studio Code` `JIRA` `Agile/Scrum`
+Professional Experience
+Angular Developer — Kautilyam (Mar 2025 – Present)
 
----
+Developing a role-based Hospital Management System for patient, billing, and appointment management
 
-## 💼 Work Experience
+Implementing REST API integrations for real-time data updates
 
-### 🏥 **Angular Developer — Kautilyam (Mar 2025 – Present)**
-- Built a full-fledged Hospital Management System
-- Integrated REST APIs for real-time data like appointments and medical records
-- Used Angular lazy loading to boost performance
+Improving performance using Lazy Loading and structured module architecture
 
-### ⚡ **Front-End Developer — Sky IT Solutions (Mar 2024 – Mar 2025)**
-- Created an e-commerce platform "ELECTRO HUB" for electronic tools
-- Designed responsive UI using Angular 8, Bootstrap, and TypeScript
+Angular Developer — Sky IT Solutions (Feb 2023 – Mar 2025)
 
----
+Developed "ELECTRO HUB", an e-commerce platform for electrical equipment
 
-## 🏆 Achievements
-- **INSPIRE Award (State Level)** – Department of Science & Technology, India (2015)
+Built responsive UI modules using Angular, TypeScript, and Bootstrap
 
----
+Integrated REST APIs and optimized user experience through performance tuning
 
-## 📚 Education
+Achievements
 
-**B.Tech (Computer Science)**  
-Thakur Shivkumarsingh Memorial Engineering College – 8.37 CGPA  
-**Bhopal Board (10th)** – 89%
+INSPIRE Award (State Level) – Department of Science & Technology, India (2015)
 
----
+Education
 
-## 🔗 Let's Connect
+B.Tech – Computer Science
+Thakur Shivkumarsingh Memorial Engineering College
+CGPA: 8.37
 
-- 📩 Email: sp028905@gmail.com  
-- 🔗 [LinkedIn](https://linkedin.com/in/nehapatil49)  
-- 🌐 Portfolio: *coming soon*
+10th – Bhopal Board
+89%
 
----
+Let's Connect
 
-> 💡 *“Code is like humor. When you have to explain it, it’s bad.”*
+📧 sp028905@gmail.com
+
+🔗 https://linkedin.com/in/nehapatil49
+
+Portfolio: Coming Soon
+
+“Clean code always looks like it was written by someone who cares.”
