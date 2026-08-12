@@ -1,67 +1,73 @@
 Neha Patil
 
-Angular Developer | 3 Years Experience
+Full Stack Developer |3+ Years Experience
 Pune, India
 📧 sp028905@gmail.com
-
 🔗 LinkedIn: https://linkedin.com/in/nehapatil49
 
 Professional Summary
 
-Angular Developer with 3+ years of experience building scalable, secure, and high-performance web applications. Strong expertise in Angular, TypeScript, REST API integration, and modular UI architecture. Experienced in developing enterprise workflow systems, implementing role-based access control, and delivering production-ready applications in Agile environments.
+Full Stack Developer with 3+ years of experience building scalable, secure, and high-performance web applications using Angular, TypeScript, ASP.NET Core Web API, C#, and SQL Server. ,postgrey ,SharePoint java ,springboot Strong expertise in developing modular UI architectures, RESTful APIs, authentication and authorization, and role-based access control. Experienced in building enterprise workflow and management systems and delivering production-ready applications in Agile/Scrum environments.
 
 Technical Skills
 
-Frontend: Angular (8–14), TypeScript, JavaScript (ES6+)
-UI Technologies: HTML5, CSS3, SCSS, Bootstrap
-Concepts: Reactive Forms, Lazy Loading, RBAC, REST API Integration, Authentication & Authorization
-Tools: Git, GitHub, JIRA, VS Code
+Frontend: Angular (8–14), TypeScript, JavaScript (ES6+), HTML5, CSS3, SCSS, Bootstrap
+Backend: C#, ASP.NET Core Web API, .NET 6/8, RESTful APIs
+Database: SQL Server, PostgreSQL
+Angular Concepts: Reactive Forms, RxJS, Lazy Loading, Modular Architecture, Angular Material, RBAC
+Security: JWT Authentication, Role-Based Access Control, Authorization
+Tools: Git, GitHub, GitLab, JIRA, VS Code, Visual Studio, Postman
 Methodology: Agile / Scrum
 
 Current Focus
 
-Working on a Hospital Management System using Angular 14 and Node.js
-
-Enhancing application performance with Lazy Loading and optimized API handling
-
-Learning advanced Angular patterns, RxJS, and UI optimization strategies
+- Developing enterprise applications using Angular and ASP.NET Core Web API
+- Building secure REST APIs with JWT authentication and role-based authorization
+- Enhancing application performance through Lazy Loading, optimized API calls, and modular architecture
+- Working with SQL Server/PostgreSQL for data management and integration
+- Strengthening expertise in RxJS, advanced Angular patterns, and .NET application architecture
 
 Professional Experience
-Angular Developer — Kautilyam (Mar 2025 – Present)
 
-Developing a role-based Hospital Management System for patient, billing, and appointment management
+Full Stack Developer — PDB Technology
 
-Implementing REST API integrations for real-time data updates
+Jul 2025 – Present | Pune, India
 
-Improving performance using Lazy Loading and structured module architecture
+- Developing enterprise web applications using Angular, TypeScript, ASP.NET Core Web API, and SQL Server/PostgreSQL.
+- Developing Angular modules for HCP Onboarding, Contract Management, and ARF workflows.
+- Building reusable UI components using Angular, Reactive Forms, RxJS, and Angular Material.
+- Developing and integrating secure RESTful APIs using ASP.NET Core Web API.
+- Implementing JWT Authentication and Role-Based Access Control (RBAC).
+- Improving application performance using Lazy Loading, optimized API handling, and OnPush change detection.
+- Working with SQL Server and PostgreSQL for database operations and application integration.
+- Working with GitLab and CI/CD for source control and deployment workflows.
+- Collaborating with cross-functional teams in an Agile/Scrum environment.
 
-Angular Developer — Sky IT Solutions (Feb 2023 – Mar 2025)
+Full Stack Developer — Kautilyam
 
-Developed "ELECTRO HUB", an e-commerce platform for electrical equipment
+Apr 2025 – Jun 2025 | Surat, India
 
-Built responsive UI modules using Angular, TypeScript, and Bootstrap
+- Developed a Hospital Management System using Angular and ASP.NET Core Web API.
+- Built modules for patient management, appointments, billing, and hospital workflows.
+- Developed reusable Angular components using TypeScript, Reactive Forms, and modular architecture.
+- Designed and integrated RESTful APIs using ASP.NET Core Web API.
+- Implemented JWT-based authentication, authorization, and Role-Based Access Control (RBAC).
+- Worked with SQL Server for database operations and CRUD functionality.
+- Improved application performance using Lazy Loading and optimized API calls.
+- Used Git/GitHub and JIRA for version control, task management, and collaboration.
+- Followed Agile/Scrum development practices.
 
-Integrated REST APIs and optimized user experience through performance tuning
+Full Stack Developer — Sky IT Solutions
 
-Achievements
+Feb 2023 – Feb 2025 | Pune, India
 
-INSPIRE Award (State Level) – Department of Science & Technology, India (2015)
-
-Education
-
-B.Tech – Computer Science
-Thakur Shivkumarsingh Memorial Engineering College
-CGPA: 8.37
-
-10th – Bhopal Board
-89%
-
-Let's Connect
-
-📧 sp028905@gmail.com
-
-🔗 https://linkedin.com/in/nehapatil49
-
-Portfolio: Coming Soon
-
-“Clean code always looks like it was written by someone who cares.”
+- Developed and maintained web applications using Angular, TypeScript, C#, and ASP.NET Core Web API.
+- Built responsive and reusable UI components using Angular, HTML5, CSS3, SCSS, and Bootstrap.
+- Developed and integrated RESTful APIs using ASP.NET Core Web API.
+- Implemented Reactive Forms, RxJS, routing, Lazy Loading, and modular Angular architecture.
+- Worked with SQL Server for database operations, CRUD functionality, and API integration.
+- Implemented authentication and authorization using JWT and role-based access control.
+- Worked on projects including GK-HOUSE and ElectroHub.
+- Debugged application issues and optimized API communication and application performance.
+- Used Git/GitHub, Postman, Visual Studio, and VS Code for development and testing.
+- Participated in Agile development, requirement analysis, debugging, testing, and production support.
