@@ -1,8 +1,8 @@
 Neha Patil
 
-Full Stack Developer |3+ Years Experience
+Full Stack Developer |2+ Years Experience
 Pune, India
-📧 sp028905@gmail.com
+📧 nehapatil1082@gmail.com
 🔗 LinkedIn: https://linkedin.com/in/nehapatil49
 
 Professional Summary
@@ -45,7 +45,7 @@ Jul 2025 – Present | Pune, India
 
 Full Stack Developer — Kautilyam
 
-Apr 2025 – Jun 2025 | Surat, India
+jan 2025 – Jun 2025 | Surat, India
 
 - Developed a Hospital Management System using Angular and ASP.NET Core Web API.
 - Built modules for patient management, appointments, billing, and hospital workflows.
@@ -57,17 +57,4 @@ Apr 2025 – Jun 2025 | Surat, India
 - Used Git/GitHub and JIRA for version control, task management, and collaboration.
 - Followed Agile/Scrum development practices.
 
-Full Stack Developer — Sky IT Solutions
 
-Feb 2023 – Feb 2025 | Pune, India
-
-- Developed and maintained web applications using Angular, TypeScript, C#, and ASP.NET Core Web API.
-- Built responsive and reusable UI components using Angular, HTML5, CSS3, SCSS, and Bootstrap.
-- Developed and integrated RESTful APIs using ASP.NET Core Web API.
-- Implemented Reactive Forms, RxJS, routing, Lazy Loading, and modular Angular architecture.
-- Worked with SQL Server for database operations, CRUD functionality, and API integration.
-- Implemented authentication and authorization using JWT and role-based access control.
-- Worked on projects including GK-HOUSE and ElectroHub.
-- Debugged application issues and optimized API communication and application performance.
-- Used Git/GitHub, Postman, Visual Studio, and VS Code for development and testing.
-- Participated in Agile development, requirement analysis, debugging, testing, and production support.
